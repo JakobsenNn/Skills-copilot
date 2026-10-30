@@ -1,5 +1,5 @@
 ---
-name: recheck
+name: pr-recheck
 description: Read-only re-review of a pull request after the author has pushed follow-up changes, respecting findings the author intentionally left unaddressed. Use when asked to re-review, follow up on a previous review, or reassess unresolved findings on a PR.
 ---
 

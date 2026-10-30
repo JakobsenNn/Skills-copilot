@@ -1,5 +1,5 @@
 ---
-name: plan
+name: task-planner
 description: Read-only, senior-engineer-level analysis of a Jira task that produces a technical implementation plan (scope, approach, edge cases, testing, risks, open questions) before any code is written. Use when asked to plan, analyze, or design a solution for a Jira task or ticket.
 ---
 

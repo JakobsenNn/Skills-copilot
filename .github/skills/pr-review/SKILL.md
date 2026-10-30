@@ -1,5 +1,5 @@
 ---
-name: review
+name: pr-review
 description: Read-only, senior-engineer-level review of a pull request covering correctness, security, performance, naming, structure, architecture, testing and maintainability. Use when asked to review a PR, diff, or branch changes.
 ---
 
