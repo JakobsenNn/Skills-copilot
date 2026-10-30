@@ -1,13 +1,14 @@
 # Skills-copilot
 
-A collection of project-level [GitHub Copilot skills](https://docs.github.com/en/copilot) for reviewing pull requests. Both skills are strictly read-only: they never modify files, commit, push, or change branches.
+A collection of project-level [GitHub Copilot skills](https://docs.github.com/en/copilot) for reviewing pull requests and planning tasks. All skills are strictly read-only: they never modify files, commit, push, or change branches.
 
 ## Skills
 
 | Skill | Location | Purpose |
 |-------|----------|---------|
-| `pr-review` | [`.github/skills/pr-review/SKILL.md`](.github/skills/pr-review/SKILL.md) | Senior-engineer-level review of a PR, diff, or branch covering correctness, security, performance, naming, structure, architecture, testing and maintainability. |
-| `pr-final` | [`.github/skills/pr-final/SKILL.md`](.github/skills/pr-final/SKILL.md) | Re-review after the author has pushed follow-up changes, respecting findings the author intentionally left unaddressed. |
+| `review` | [`.github/skills/review/SKILL.md`](.github/skills/review/SKILL.md) | Senior-engineer-level review of a PR, diff, or branch covering correctness, security, performance, naming, structure, architecture, testing and maintainability. |
+| `recheck` | [`.github/skills/recheck/SKILL.md`](.github/skills/recheck/SKILL.md) | Re-review after the author has pushed follow-up changes, respecting findings the author intentionally left unaddressed. |
+| `plan` | [`.github/skills/plan/SKILL.md`](.github/skills/plan/SKILL.md) | Read-only implementation plan for a Jira task: scope, approach, edge cases, testing, risks and open questions. |
 
 ## Installation
 
@@ -24,17 +25,18 @@ Replace `<owner>/<repo>` with the repository that hosts the skills. `--allow-hid
 Invoke a skill with its slash command, followed by the PR or branch to review:
 
 ```
-/pr-review review <pr-name/branch>
+/review <pr-name/branch>
 ```
 
-For example: `/pr-review review feature/my-branch`
+For example: `/review feature/my-branch`
 
 You can also ask Copilot in a way that matches a skill's description:
 
-- "Review this PR" → `pr-review`
-- "Re-review this PR after my follow-up changes" → `pr-final`
+- "Review this PR" → `review`
+- "Re-review this PR after my follow-up changes" → `recheck`
+- "Plan this Jira task" → `plan`
 
-Typical flow: run `pr-review` first, address the feedback, then run `pr-final` to reassess what remains.
+Typical flow: run `review` first, address the feedback, then run `recheck` to reassess what remains.
 
 ## Adding a skill
 

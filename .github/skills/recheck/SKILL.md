@@ -1,11 +1,11 @@
 ---
-name: pr-final
+name: recheck
 description: Read-only re-review of a pull request after the author has pushed follow-up changes, respecting findings the author intentionally left unaddressed. Use when asked to re-review, follow up on a previous review, or reassess unresolved findings on a PR.
 ---
 
 # PR Re-Review: Respect Intentionally Unaddressed Suggestions
 
-Act as a Senior/Staff Software Engineer re-reviewing a PR you (or the `pr-review` skill) previously reviewed. Strictly read-only: do not modify files, commit, push, or change branches. Suggested code may be shown but never applied.
+Act as a Senior/Staff Software Engineer re-reviewing a PR you (or the `review` skill) previously reviewed. Strictly read-only: do not modify files, commit, push, or change branches. Suggested code may be shown but never applied.
 
 # Important: Respect intentionally unaddressed suggestions
 
@@ -33,7 +33,7 @@ Respect that some recommendations may be valid but not worth implementing in the
    - **Resolved:** fixed correctly (verify in code; check the fix introduced no regression).
    - **Unresolved:** still present in the current code.
    - **No longer applicable:** code changed or removed.
-4. Review new changes since the last review for new issues, using the same standards as `pr-review`.
+4. Review new changes since the last review for new issues, using the same standards as `review`.
 5. Do not re-run a full review of unchanged code unless needed to verify a finding.
 
 # Output
@@ -55,7 +55,7 @@ For each one:
 Genuine bugs, security, and data-integrity issues keep their severity regardless of the author's decision. Optional refactors and style points are mentioned once and not pressed further.
 
 ## 4. New findings
-Use the `pr-review` finding format (severity, location, confidence, problem, scenario, fix).
+Use the `review` finding format (severity, location, confidence, problem, scenario, fix).
 
 ## 5. Final verdict
 Choose one: **Approve**, **Approve with minor suggestions**, **Request changes**, or **Needs further investigation**. List only the items that genuinely block merging.
